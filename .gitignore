@@ -1,0 +1,21 @@
+# CST Studio Suite
+*.bak
+*.tmp
+Result/
+*/Result/
+ModelCache/
+*.lok
+
+# MATLAB
+*.asv
+*.mex*
+slprj/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# Sistema
+.DS_Store
+Thumbs.db

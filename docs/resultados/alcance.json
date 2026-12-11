@@ -1,0 +1,116 @@
+{
+ "LongFast (SF11, 250 kHz)": {
+  "Monopolo com radiais (referência)": {
+   "plmax": 145.92059991327963,
+   "erp": 21.05,
+   "Campo aberto, à vista": 6.66969933801834,
+   "Rural com árvores / suburbano": 3.3427681603470627,
+   "Cidade (prédios)": 1.581634963484564,
+   "Um dos lados dentro de casa": 1.0570761076587667,
+   "Um nó num ponto alto (30 m)": 27.612118239346188
+  },
+  "Chicote λ/4 na placa (SMA)": {
+   "plmax": 134.52059991327963,
+   "erp": 20.35,
+   "Campo aberto, à vista": 3.46024027620838,
+   "Rural com árvores / suburbano": 1.7342282517185472,
+   "Cidade (prédios)": 0.8205522806271975,
+   "Um dos lados dentro de casa": 0.5484111258042427,
+   "Um nó num ponto alto (30 m)": 15.474664952169189
+  },
+  "MIFA impressa na placa": {
+   "plmax": 128.02059991327963,
+   "erp": 17.1,
+   "Campo aberto, à vista": 2.3801605729601003,
+   "Rural com árvores / suburbano": 1.1929060931505764,
+   "Cidade (prédios)": 0.564425019797016,
+   "Um dos lados dentro de casa": 0.3772300289048807,
+   "Um nó num ponto alto (30 m)": 10.644401677007263
+  },
+  "MIFA impressa na placa, pousada": {
+   "plmax": 138.02059991327963,
+   "erp": 17.1,
+   "Campo aberto, à vista": 4.232590539481391,
+   "Rural com árvores / suburbano": 2.1213203435596433,
+   "Cidade (prédios)": 1.0037053912158451,
+   "Um dos lados dentro de casa": 0.670820393249937,
+   "Um nó num ponto alto (30 m)": 18.928720334405796
+  }
+ },
+ "LongSlow (SF12, 125 kHz)": {
+  "Monopolo com radiais (referência)": {
+   "plmax": 151.43089986991944,
+   "erp": 21.05,
+   "Campo aberto, à vista": 9.159331041404107,
+   "Rural com árvores / suburbano": 4.590539786517728,
+   "Cidade (prédios)": 2.1720196793036286,
+   "Um dos lados dentro de casa": 1.4516561415019134,
+   "Um nó num ponto alto (30 m)": 27.612118239346188
+  },
+  "Chicote λ/4 na placa (SMA)": {
+   "plmax": 140.03089986991944,
+   "erp": 20.35,
+   "Campo aberto, à vista": 4.75186130084369,
+   "Rural com árvores / suburbano": 2.3815722199503417,
+   "Cidade (prédios)": 1.1268438941771917,
+   "Um dos lados dentro de casa": 0.753119262722658,
+   "Um nó num ponto alto (30 m)": 21.250969776674168
+  },
+  "MIFA impressa na placa": {
+   "plmax": 133.53089986991944,
+   "erp": 17.1,
+   "Campo aberto, à vista": 3.2686148977019567,
+   "Rural com árvores / suburbano": 1.638188058372134,
+   "Cidade (prédios)": 0.7751107422344381,
+   "Um dos lados dentro de casa": 0.5180405500144812,
+   "Um nó num ponto alto (30 m)": 14.617690207060194
+  },
+  "MIFA impressa na placa, pousada": {
+   "plmax": 143.53089986991944,
+   "erp": 17.1,
+   "Campo aberto, à vista": 5.81251057192987,
+   "Rural com árvores / suburbano": 2.913156093974807,
+   "Cidade (prédios)": 1.3783634734154881,
+   "Um dos lados dentro de casa": 0.9212208436559908,
+   "Um nó num ponto alto (30 m)": 25.99433751754274
+  }
+ },
+ "MediumFast (SF9, 250 kHz)": {
+  "Monopolo com radiais (referência)": {
+   "plmax": 140.92059991327963,
+   "erp": 21.05,
+   "Campo aberto, à vista": 5.001568911568468,
+   "Rural com árvores / suburbano": 2.5067224865851685,
+   "Cidade (prédios)": 1.1860589003948248,
+   "Um dos lados dentro de casa": 0.7926952519570007,
+   "Um nó num ponto alto (30 m)": 22.36769616083348
+  },
+  "Chicote λ/4 na placa (SMA)": {
+   "plmax": 129.52059991327963,
+   "erp": 20.35,
+   "Campo aberto, à vista": 2.5948141460276015,
+   "Rural com árvores / suburbano": 1.3004877236244872,
+   "Cidade (prédios)": 0.6153274036968758,
+   "Um dos lados dentro de casa": 0.4112503275740945,
+   "Um nó num ponto alto (30 m)": 11.604361638991579
+  },
+  "MIFA impressa na placa": {
+   "plmax": 123.02059991327963,
+   "erp": 17.1,
+   "Campo aberto, à vista": 1.7848686309441992,
+   "Rural com árvores / suburbano": 0.8945533715310204,
+   "Cidade (prédios)": 0.4232590539481391,
+   "Um dos lados dentro de casa": 0.282882614262085,
+   "Um nó num ponto alto (30 m)": 7.982175179396428
+  },
+  "MIFA impressa na placa, pousada": {
+   "plmax": 133.02059991327963,
+   "erp": 17.1,
+   "Campo aberto, à vista": 3.1739951360324303,
+   "Rural com árvores / suburbano": 1.590765841774512,
+   "Cidade (prédios)": 0.7526728607485293,
+   "Um dos lados dentro de casa": 0.5030443284002487,
+   "Um nó num ponto alto (30 m)": 14.194537768844413
+  }
+ }
+}
