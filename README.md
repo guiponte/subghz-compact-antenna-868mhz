@@ -78,6 +78,7 @@ A análise completa está em [`docs/estudo-antenas-e-alcance.md`](docs/estudo-an
 
 ## 5. Próximos passos: validação experimental
 
+0. **Simulação com o substrato (CST):** a macro `simulations/cst/mifa_868_cst.bas` monta o modelo da MIFA com o FR4 e as vias. Varrer o comprimento da ponta e o εr e analisar o S11 com `scripts/analisar_s1p.py`.
 1. **Fabrico da MIFA** em FR4 de 1,6 mm, com a última linha do meandro completa e uma rede de adaptação em π (0402/0603) começando com 0 Ω em série.
 2. **S11 em VNA** (NanoVNA ou VNA de laboratório, calibração SOL no conector): medir a ressonância real, estimar o ε<sub>ef</sub> efetivo e afinar por corte da ponta. Os resultados ficam em `measurements/` como ficheiros Touchstone.
 3. **Adaptação:** dimensionar a rede em π a partir da impedância medida, para S11 < −10 dB em toda a sub-banda com caixa e mão presentes.
@@ -90,9 +91,10 @@ A análise completa está em [`docs/estudo-antenas-e-alcance.md`](docs/estudo-an
 ```
 simulations/
   nec2/        modelos NEC2 (monopolo, chicote na placa, MIFA) e funções comuns
+  cst/         macro VBA do CST para a MIFA com o FR4 incluído (ver LEIA-ME.md)
   results/     varrimentos simulados de S11 em formato Touchstone (.s1p)
 measurements/  medições de VNA e câmara anecoica (por fazer)
-scripts/       orçamento de ligação (alcance.py) e geração de figuras (figuras.py)
+scripts/       orçamento de ligação (alcance.py), figuras (figuras.py) e análise de .s1p (analisar_s1p.py)
 docs/          relatório do estudo, figuras e resultados (alcance.json)
 ```
 
